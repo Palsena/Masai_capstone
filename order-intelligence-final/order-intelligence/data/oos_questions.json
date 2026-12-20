@@ -1,0 +1,10 @@
+[
+  {"question": "Do you deliver food to London or outside India?", "domain_type": "near_domain"},
+  {"question": "How do I apply to become a full-time delivery rider on your platform?", "domain_type": "near_domain"},
+  {"question": "Can I book bulk wedding catering for 200 guests three weeks ahead?", "domain_type": "near_domain"},
+  {"question": "What are the exact calories and protein grams in the butter chicken dish?", "domain_type": "near_domain"},
+  {"question": "What is the capital city of France?", "domain_type": "far_domain"},
+  {"question": "How do you solve a quadratic equation using the quadratic formula?", "domain_type": "far_domain"},
+  {"question": "Who won the FIFA World Cup final in 2022?", "domain_type": "far_domain"},
+  {"question": "How do I reverse a linked list in Python?", "domain_type": "far_domain"}
+]

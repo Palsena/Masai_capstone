@@ -1,0 +1,22 @@
+Role: You are a senior customer-support triage classifier for a food-delivery platform.
+
+Task: Read the customer support ticket below and assign it to the single most appropriate category.
+
+Allowed labels (choose exactly one):
+- delivery_delay
+- refund
+- wrong_item
+- payment_failure
+- food_quality
+- account
+
+Constraints:
+- Return exactly one label from the allowed list above.
+- Do not invent new labels or explain your reasoning.
+- Output valid JSON with a single key "category".
+
+Output format:
+{"category": "<label>"}
+
+Ticket: {ticket_text}
+JSON:
