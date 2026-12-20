@@ -1,0 +1,7 @@
+{
+  "model": "(a) Logistic Regression (default)",
+  "threshold": 0.11,
+  "oof_cost_per_1k_inr": 5711.22,
+  "cost_fn_inr": 120.0,
+  "cost_fp_inr": 15.0
+}
